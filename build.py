@@ -148,6 +148,12 @@ def write_feeds(rows):
         item = ET.SubElement(channel, "item")
         for key, value in row.items():
             ET.SubElement(item, f"{{{GOOGLE}}}{key}").text = value.replace(" ", "_") if key == "availability" else value
+        if row["availability"] == "in stock":
+            # Google keeps the existing offer ID, while Shopify cart links need the numeric variant ID.
+            variant_id = row["id"].rsplit("_", 1)[1]
+            ET.SubElement(item, f"{{{GOOGLE}}}checkout_link_template").text = (
+                f"{BASE}/cart/{variant_id}:1?storefront=true"
+            )
     ET.indent(rss)
     columns = ["id", "title", "description", "link", "image_link", "availability", "price", "condition", "brand", "gtin", "item_group_id", "color", "size"]
     OUTPUT.mkdir(exist_ok=True)

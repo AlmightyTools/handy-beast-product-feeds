@@ -17,6 +17,7 @@
       <g:item_group_id>15663863202080</g:item_group_id>
       <g:color>Blue</g:color>
       <g:size>131 ft (40 m)</g:size>
+      <g:checkout_link_template>https://handybeast.com/cart/68647475511584:1?storefront=true</g:checkout_link_template>
     </item>
     <item>
       <g:id>shopify_US_15663863202080_68647475544352</g:id>
@@ -31,6 +32,7 @@
       <g:item_group_id>15663863202080</g:item_group_id>
       <g:color>Blue</g:color>
       <g:size>196 ft (60 m)</g:size>
+      <g:checkout_link_template>https://handybeast.com/cart/68647475544352:1?storefront=true</g:checkout_link_template>
     </item>
     <item>
       <g:id>shopify_US_15663863202080_68647475577120</g:id>
@@ -45,6 +47,7 @@
       <g:item_group_id>15663863202080</g:item_group_id>
       <g:color>Yellow</g:color>
       <g:size>131 ft (40 m)</g:size>
+      <g:checkout_link_template>https://handybeast.com/cart/68647475577120:1?storefront=true</g:checkout_link_template>
     </item>
     <item>
       <g:id>shopify_US_15663863202080_68647475609888</g:id>
@@ -59,6 +62,7 @@
       <g:item_group_id>15663863202080</g:item_group_id>
       <g:color>Yellow</g:color>
       <g:size>196 ft (60 m)</g:size>
+      <g:checkout_link_template>https://handybeast.com/cart/68647475609888:1?storefront=true</g:checkout_link_template>
     </item>
     <item>
       <g:id>shopify_US_15663863234848_68647475642656</g:id>
@@ -72,6 +76,7 @@
       <g:brand>Handy Beast</g:brand>
       <g:item_group_id>15663863234848</g:item_group_id>
       <g:color>Yellow</g:color>
+      <g:checkout_link_template>https://handybeast.com/cart/68647475642656:1?storefront=true</g:checkout_link_template>
     </item>
     <item>
       <g:id>shopify_US_15663863234848_68647475675424</g:id>
@@ -85,6 +90,7 @@
       <g:brand>Handy Beast</g:brand>
       <g:item_group_id>15663863234848</g:item_group_id>
       <g:color>Pink</g:color>
+      <g:checkout_link_template>https://handybeast.com/cart/68647475675424:1?storefront=true</g:checkout_link_template>
     </item>
     <item>
       <g:id>shopify_US_15663863267616_68647475708192</g:id>
@@ -96,6 +102,7 @@
       <g:price>69.95 USD</g:price>
       <g:condition>new</g:condition>
       <g:brand>Handy Beast</g:brand>
+      <g:checkout_link_template>https://handybeast.com/cart/68647475708192:1?storefront=true</g:checkout_link_template>
     </item>
     <item>
       <g:id>shopify_US_15663863300384_68647475740960</g:id>
@@ -108,6 +115,7 @@
       <g:condition>new</g:condition>
       <g:brand>Handy Beast</g:brand>
       <g:color>Gray</g:color>
+      <g:checkout_link_template>https://handybeast.com/cart/68647475740960:1?storefront=true</g:checkout_link_template>
     </item>
     <item>
       <g:id>shopify_US_15663863333152_68647475773728</g:id>
@@ -121,6 +129,7 @@
       <g:brand>Handy Beast</g:brand>
       <g:item_group_id>15663863333152</g:item_group_id>
       <g:color>Orange</g:color>
+      <g:checkout_link_template>https://handybeast.com/cart/68647475773728:1?storefront=true</g:checkout_link_template>
     </item>
     <item>
       <g:id>shopify_US_15663863333152_68647475806496</g:id>
@@ -134,6 +143,7 @@
       <g:brand>Handy Beast</g:brand>
       <g:item_group_id>15663863333152</g:item_group_id>
       <g:color>Black</g:color>
+      <g:checkout_link_template>https://handybeast.com/cart/68647475806496:1?storefront=true</g:checkout_link_template>
     </item>
     <item>
       <g:id>shopify_US_15663863365920_68647475839264</g:id>
@@ -145,6 +155,7 @@
       <g:price>34.90 USD</g:price>
       <g:condition>new</g:condition>
       <g:brand>Handy Beast</g:brand>
+      <g:checkout_link_template>https://handybeast.com/cart/68647475839264:1?storefront=true</g:checkout_link_template>
     </item>
     <item>
       <g:id>shopify_US_15663863398688_68647475872032</g:id>
@@ -156,6 +167,7 @@
       <g:price>19.99 USD</g:price>
       <g:condition>new</g:condition>
       <g:brand>Handy Beast</g:brand>
+      <g:checkout_link_template>https://handybeast.com/cart/68647475872032:1?storefront=true</g:checkout_link_template>
     </item>
     <item>
       <g:id>shopify_US_15663863431456_68647475904800</g:id>
@@ -167,6 +179,7 @@
       <g:price>39.99 USD</g:price>
       <g:condition>new</g:condition>
       <g:brand>Handy Beast</g:brand>
+      <g:checkout_link_template>https://handybeast.com/cart/68647475904800:1?storefront=true</g:checkout_link_template>
     </item>
   </channel>
 </rss>
